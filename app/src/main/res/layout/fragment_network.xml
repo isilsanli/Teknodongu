@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#0B132B"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INDUSTRIAL IoT NETWORKING &amp; SECURITY"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:letterSpacing="0.03"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gateway Matrisi, Paket Kayıp Analizi ve Veri Kaybı Önleme Sistemi"
+                android:textSize="11sp"
+                android:textColor="#A0AAB5"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📡 Altyapı Bağlantı Test Modülü"
+                    android:textStyle="bold"
+                    android:textColor="#1C2541"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginBottom="8dp">
+                    <Button
+                        android:id="@+id/btnNetworkPing"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginRight="4dp"
+                        android:text="Ağı Tara &amp; Pingle"
+                        android:backgroundTint="#0B132B"
+                        android:textSize="11sp"/>
+                    <Button
+                        android:id="@+id/btnSimuleKopukluk"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginLeft="4dp"
+                        android:text="Ağ Kopması Simüle Et"
+                        android:backgroundTint="#C62828"
+                        android:textSize="11sp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            app:cardCornerRadius="8dp">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp">
+                <TextView
+                    android:id="@+id/lblNet1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Master Gateway - Ana Sunucu İstasyonu"
+                    android:textStyle="bold"
+                    android:textColor="#1C2541"
+                    android:textSize="13sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/lblNet1"
+                    android:layout_marginTop="4dp"
+                    android:text="IP: 192.168.10.254 | Sinyal: -42 dBm | Paket Kaybı: %0.01"
+                    android:textSize="11sp"
+                    android:textColor="#5A6E85"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:text="ONLINE"
+                    android:textColor="#2E7D32"
+                    android:textStyle="bold"
+                    android:textSize="11sp"/>
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="8dp">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="14dp">
+                <TextView
+                    android:id="@+id/lblNet2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Zone 01-14 Ortak Alıcı Düğüm (Node-ESP32)"
+                    android:textStyle="bold"
+                    android:textColor="#1C2541"
+                    android:textSize="13sp"/>
+                <TextView
+                    android:id="@+id/txtNet2Details"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/lblNet2"
+                    android:layout_marginTop="4dp"
+                    android:text="IP: 192.168.10.12 | Ölçüm için ağı taratın..."
+                    android:textSize="11sp"
+                    android:textColor="#5A6E85"/>
+                <TextView
+                    android:id="@+id/txtNet2Status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:text="STANDBY"
+                    android:textColor="#FF9800"
+                    android:textStyle="bold"
+                    android:textSize="11sp"/>
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔐 DPI &amp; Donanımsal Veri Güvence Log Akışı"
+            android:textStyle="bold"
+            android:textColor="#0B132B"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:id="@+id/layoutCryptoPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:background="#1C2541">
+
+                <TextView
+                    android:id="@+id/txtCryptoTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SİBER GÜVENLİK: AES-256 ENCRYPTION ACTIVE"
+                    android:textColor="#00E676"
+                    android:textStyle="bold"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.02"/>
+
+                <TextView
+                    android:id="@+id/txtCryptoLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="[INFO]: Kurumsal ağ ile PLC/OT katmanı izole edildi.\n[DPI]: Paket denetimi aktif, sızma saptanmadı.\n[STORAGE]: Veri kaybı koruma bariyeri hazır."
+                    android:textColor="#FFFFFF"
+                    android:fontFamily="monospace"
+                    android:textSize="11sp"
+                    android:lineSpacingMultiplier="1.2"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

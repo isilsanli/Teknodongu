@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#1C2541"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TEKNODÖNGÜ ENTEGRE SCADA "
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:letterSpacing="0.05"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Endüstri 4.0 Akıllı Tesis Otomasyon ve Karar Destek Sistemi"
+                    android:textSize="11sp"
+                    android:textColor="#A0AAB5"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:text="● SYSTEM "
+                android:textColor="#00E676"
+                android:textStyle="bold"
+                android:textSize="10sp" />
+        </RelativeLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFFFFF">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📅 Otonom İş Gücü &amp; Hasat Zamanlama Matrisi"
+                    android:textStyle="bold"
+                    android:textColor="#0B132B"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="4dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Aynı vardiyadaki görev çakışmalarını ve larva gelişim uyumunu denetler."
+                    android:textSize="11sp"
+                    android:textColor="#7A8B9B"
+                    android:layout_marginBottom="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+                    <EditText
+                        android:id="@+id/edtPlanOdaNo"
+                        android:layout_width="0dp"
+                        android:layout_height="45dp"
+                        android:layout_weight="1"
+                        android:hint="Oda No (1-14)"
+                        android:inputType="number"
+                        android:textSize="13sp"
+                        android:paddingLeft="10dp"
+                        android:background="@android:drawable/editbox_background"
+                        android:layout_marginRight="4dp"/>
+                    <CheckBox
+                        android:id="@+id/cbGorevBesleme"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Besleme"
+                        android:textSize="11sp"
+                        android:layout_gravity="center_vertical"/>
+                    <CheckBox
+                        android:id="@+id/cbGorevHasat"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hasat"
+                        android:textSize="11sp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="4dp"/>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnGorevAta"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Vardiya Akışını Doğrula ve Ata"
+                    android:background="@drawable/btn_gradient_dark"
+                    app:backgroundTint="@null"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <LinearLayout
+                    android:id="@+id/layoutVardiyaAlert"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:background="#E8F5E9">
+                    <TextView
+                        android:id="@+id/txtVardiyaStatusTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VARDİYA DURUMU: OPTERATÖR AKIŞI OPTİMİZE"
+                        android:textStyle="bold"
+                        android:textColor="#2E7D32"
+                        android:textSize="11sp"/>
+                    <TextView
+                        android:id="@+id/txtVardiyaStatusDesc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Görev çakışması yok. İş gücü kaynakları dengeli dağıtıldı."
+                        android:textColor="#2E7D32"
+                        android:textSize="11sp"
+                        android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFFFFF">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📊 Kimyasal Kütle Dengesi &amp; Geri Dönüşüm Çarpanı"
+                    android:textStyle="bold"
+                    android:textColor="#0B132B"
+                    android:textSize="15sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+                    <EditText
+                        android:id="@+id/edtAtikMiktari"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_weight="1"
+                        android:hint="Giren Organik Atık (kg)"
+                        android:inputType="number"
+                        android:text="10000"
+                        android:textSize="14sp"
+                        android:paddingLeft="10dp"
+                        android:background="@android:drawable/editbox_background"/>
+                    <Button
+                        android:id="@+id/btnHesaplaKutle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginLeft="6dp"
+                        android:text="Hesapla"
+                        android:background="@drawable/btn_gradient_dark"
+                        app:backgroundTint="@null"/>
+                </LinearLayout>
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:useDefaultMargins="true">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:background="#F8F9FA"
+                        android:layout_columnWeight="1">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yaş Larva Çıktısı" android:textSize="10sp" android:textColor="#5A6E85"/>
+                        <TextView android:id="@+id/txtOutLarva" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2,500 kg" android:textStyle="bold" android:textColor="#2E7D32" android:textSize="15sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:background="#F8F9FA"
+                        android:layout_columnWeight="1">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Organik Gübre (Frass)" android:textSize="10sp" android:textColor="#5A6E85"/>
+                        <TextView android:id="@+id/txtOutGubre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4,000 kg" android:textStyle="bold" android:textColor="#2E7D32" android:textSize="15sp"/>
+                    </LinearLayout>
+                </GridLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎛️ 14 Bağımsız Üretim Bölgesi Canlı İzleme"
+            android:textStyle="bold"
+            android:textColor="#0B132B"
+            android:textSize="15sp"
+            android:layout_marginBottom="12dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:useDefaultMargins="true">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:id="@+id/room1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:background="#FFFFFF">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Zone 01 (İnkübasyon)" android:textStyle="bold" android:textSize="12sp" android:textColor="#0B132B"/>
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="10dp"
+                            android:layout_height="10dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            app:cardCornerRadius="5dp"
+                            app:cardElevation="0dp">
+                            <View android:id="@+id/ledOda1" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#4CAF50"/>
+                        </androidx.cardview.widget.CardView>
+                    </RelativeLayout>
+                    <TextView android:id="@+id/txtOda1Veri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="28.2 °C | %65 Nem\nHasat: 4 Gün Kaldı" android:textSize="11sp" android:textColor="#5A6E85" android:layout_marginTop="6dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:id="@+id/room2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:background="#FFFFFF">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Zone 02 (Büyütme)" android:textStyle="bold" android:textSize="12sp" android:textColor="#0B132B"/>
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="10dp"
+                            android:layout_height="10dp"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            app:cardCornerRadius="5dp"
+                            app:cardElevation="0dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="#4CAF50"/>
+                        </androidx.cardview.widget.CardView>
+                    </RelativeLayout>
+                    <TextView android:id="@+id/txtOda2Veri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="27.8 °C | %62 Nem\nHasat: 11 Gün Kaldı" android:textSize="11sp" android:textColor="#5A6E85" android:layout_marginTop="6dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:weightSum="2">
+            <Button
+                android:id="@+id/btnSimuleNormal"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginRight="4dp"
+                android:text="Sistemi Stabilize Et"
+                android:background="@drawable/btn_gradient_green"
+                app:backgroundTint="@null"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="11sp"/>
+            <Button
+                android:id="@+id/btnSimuleKritik"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="4dp"
+                android:text="Sıcaklık Sapması Tetikle"
+                android:background="@drawable/btn_gradient_red"
+                app:backgroundTint="@null"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
